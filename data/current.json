@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T06:25:35Z",
+  "timestamp": "2026-12-17T13:37:37Z",
   "brands": {
     "atlantsolia": {
       "name": "Atlantsolía",
@@ -22,31 +22,31 @@
       "stations": 80,
       "bensin95": 241.6,
       "diesel": 305.9,
-      "bensin95_discount": 232.9,
+      "bensin95_discount": 245.8,
       "diesel_discount": 304.1
     },
     "ob": {
       "name": "ÓB",
       "stations": 46,
-      "bensin95": 240.2,
+      "bensin95": 235.2,
       "diesel": 304.2,
-      "bensin95_discount": 248.0,
+      "bensin95_discount": 243.0,
       "diesel_discount": 305.2
     },
     "olis": {
       "name": "Olís",
       "stations": 19,
-      "bensin95": 261.2,
+      "bensin95": 256.2,
       "diesel": 319.3,
-      "bensin95_discount": 251.2,
+      "bensin95_discount": 246.2,
       "diesel_discount": 309.3
     },
     "orkan": {
       "name": "Orkan",
       "stations": 73,
-      "bensin95": 240.0,
+      "bensin95": 235.1,
       "diesel": 304.0,
-      "bensin95_discount": 244.6,
+      "bensin95_discount": 240.9,
       "diesel_discount": 302.0
     }
   }
