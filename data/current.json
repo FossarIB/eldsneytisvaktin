@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-22T04:14:49Z",
+  "timestamp": "2026-12-22T11:42:57Z",
   "brands": {
     "atlantsolia": {
       "name": "Atlantsolía",
       "stations": 24,
-      "bensin95": 235.1,
+      "bensin95": 232.1,
       "diesel": 304.1,
-      "bensin95_discount": 240.7,
+      "bensin95_discount": 237.7,
       "diesel_discount": 304.3
     },
     "costco": {
@@ -44,9 +44,9 @@
     "orkan": {
       "name": "Orkan",
       "stations": 73,
-      "bensin95": 235.0,
+      "bensin95": 232.0,
       "diesel": 304.0,
-      "bensin95_discount": 237.9,
+      "bensin95_discount": 236.6,
       "diesel_discount": 302.0
     }
   }
