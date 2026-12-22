@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T18:18:01Z",
+  "timestamp": "2026-12-22T23:26:05Z",
   "brands": {
     "atlantsolia": {
       "name": "Atlantsolía",
@@ -12,7 +12,7 @@
     "costco": {
       "name": "Costco",
       "stations": 1,
-      "bensin95": 220.0,
+      "bensin95": 215.0,
       "diesel": 284.0,
       "bensin95_discount": null,
       "diesel_discount": null
