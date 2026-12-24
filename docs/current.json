@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T09:25:37Z",
+  "timestamp": "2026-12-24T16:42:56Z",
   "brands": {
     "atlantsolia": {
       "name": "Atlantsolía",
@@ -45,9 +45,9 @@
       "name": "Orkan",
       "stations": 73,
       "bensin95": 232.0,
-      "diesel": 304.0,
+      "diesel": 300.8,
       "bensin95_discount": 236.6,
-      "diesel_discount": 300.1
+      "diesel_discount": 300.0
     }
   }
 }
